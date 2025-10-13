@@ -7,7 +7,7 @@ import data from "./data/recipes.json";
 function App() {
   return (
     <>
-
+    <h1>hello Kimsean</h1>
     <Menu recipes = {data}/>
     </>
   );
